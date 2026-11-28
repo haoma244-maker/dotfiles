@@ -1,0 +1,11 @@
+[     0 ms] >> mangohudLabelClick BEGIN
+[    44 ms]   FormResize BEGIN
+[  3774 ms] << mangohudLabelClick END
+[ 70859 ms] >> mangohudLabelClick BEGIN
+[ 84467 ms] << mangohudLabelClick END
+[ 84509 ms]   FormResize BEGIN
+[ 84624 ms]   FormResize BEGIN
+[     0 ms] >> mangohudLabelClick BEGIN
+[    67 ms]   FormResize BEGIN
+[   164 ms]   FormResize BEGIN
+[  4241 ms] << mangohudLabelClick END
